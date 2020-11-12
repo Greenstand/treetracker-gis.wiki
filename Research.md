@@ -5,3 +5,5 @@
 [[Location Analysis]]
 
 [[Geogig]]
+
+[[CKAN]]
