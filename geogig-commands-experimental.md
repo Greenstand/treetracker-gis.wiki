@@ -1,3 +1,4 @@
+```
 Usage: geogig export [options] [<commit-ish>:]<path> <table> (define source feature type tree and target table name)
   Options:
     --alter
@@ -66,6 +67,7 @@ Usage: geogig import [options]
  ./bin/geogig --repo repo2/ status
  ./bin/geogig --repo repo2/ add
  ./bin/geogig --repo repo2/ commit -m "Changed one attributes on one tree"
+<<<<<<< HEAD
 
 
  ./bin/geogig init "postgresql://localhost/geogig2/repo?user=zaven&password="
@@ -113,3 +115,4 @@ Usage: geogig import [options]
     --user, -U
        User name.  Default: postgres
        Default: zaven
+```
