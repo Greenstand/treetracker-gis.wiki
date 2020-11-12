@@ -66,3 +66,50 @@ Usage: geogig import [options]
  ./bin/geogig --repo repo2/ status
  ./bin/geogig --repo repo2/ add
  ./bin/geogig --repo repo2/ commit -m "Changed one attributes on one tree"
+
+
+ ./bin/geogig init "postgresql://localhost/geogig2/repo?user=zaven&password="
+ ./bin/geogig --repo "postgresql://localhost/geogig2/repo?user=zaven&password="  pg import --host localhost --database treetracker2 --user zaven --table trees100
+ ./bin/geogig --repo "postgresql://localhost/geogig2/repo?user=zaven&password=" status
+
+# this is giving an error, but seems like the right workflow
+ ./bin/geogig --repo "postgresql://localhost/geogig2/repo?user=zaven&password=" pg export --database treetracker2 --user zaven -o trees100 trees_edit
+ ./bin/geogig --repo "postgresql://localhost/geogig2/repo?user=zaven&password=" pg export --database treetracker --user zaven --schema public trees100 trees100
+
+
+
+
+ Usage: geogig export [options] [<commit-ish>:]<path> <table> (define source feature type tree and target table name)
+  Options:
+    --alter
+       Export all features if several types are found, altering them to adapt to
+       the output feature type
+       Default: false
+    --database, -D
+       The database to connect to.  Default: database
+       Default: treetracker
+    --defaulttype
+       Export only features with the tree default feature type if several types
+       are found
+       Default: false
+    --featuretype
+       Export only features with the specified feature type if several types are
+       found
+    --host, -H
+       Machine name or IP address to connect to. Default: localhost
+       Default: localhost
+    --overwrite, -o
+       Overwrite output table
+       Default: false
+    --password, -W
+       Password.  Default: <no password>
+       Default: <empty string>
+    --port, -P
+       Port number to connect to.  Default: 5432
+       Default: 5432
+    --schema, -S
+       The database schema to access.  Default: public
+       Default: public
+    --user, -U
+       User name.  Default: postgres
+       Default: zaven
