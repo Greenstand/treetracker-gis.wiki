@@ -1,0 +1,1 @@
+[[Spatial Subsampling|spatial-subsampling]]
