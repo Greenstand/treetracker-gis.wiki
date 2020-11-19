@@ -11,3 +11,5 @@ https://desktop.arcgis.com/en/arcmap/10.3/tools/analysis-toolbox/near.htm
 http://www.spatialecology.com/gme/
 
 https://cran.r-project.org/web/packages/spatialEco/spatialEco.pdf
+
+https://www.sciencedirect.com/topics/computer-science/spatial-sampling
