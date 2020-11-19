@@ -10,3 +10,4 @@
 
 [[Team Project Board|https://github.com/orgs/Greenstand/projects/8]]
 
+Team Meeting Schedule: Tuesdays at 5pm PST <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MGRiYzZuNnVnajYzODJzNXRkaXNqZ2cwNWRfMjAyMDExMThUMDEwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
