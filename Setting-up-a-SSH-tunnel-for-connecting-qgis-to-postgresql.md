@@ -1,4 +1,4 @@
-Setting up a SSH Tunnel:
+Setting up a SSH Tunnel using PuTTY (https://www.putty.org/)
 
 Key: ppk format - convert format using the PuTTYgen - save as private key
 
