@@ -4,6 +4,8 @@
 
 [[Workflows]] - Documentation of defined GIS related processes supporting the Treetracker platform.
 
+[[System Documentation]]
+
 [[Research]] - Collections of links and information related to specific Treetracker GIS subprojects
 
 [[Team Project Board|https://github.com/orgs/Greenstand/projects/8]]
