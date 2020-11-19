@@ -1,6 +1,4 @@
-Welcome to the treetracker-gis wiki!
-
-
+# Welcome to the Treetracker GIS Team Homepage!
 
 [[Tools]] - GIS tools used by Greenstand
 
@@ -8,5 +6,5 @@ Welcome to the treetracker-gis wiki!
 
 [[Research]] - Collections of links and information related to specific Treetracker GIS subprojects
 
-https://github.com/orgs/Greenstand/projects/8
+[[Team Project Board|https://github.com/orgs/Greenstand/projects/8]]
 
