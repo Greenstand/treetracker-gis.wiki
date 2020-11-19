@@ -5,13 +5,13 @@ Generating a Key: The key should be in ppk format - convert format using the PuT
 PuTTY: 
 1. Session tab: Bastion-like server or Bastion Host name/ IP address and port
 1. Connection > SSH > Auth tab: load private key 
-1. Connection > SSH > Tunnels tab: 
+1. Connection > SSH > Tunnels tab: Add a new forwarded port
 
                                    Souce Port (different from the port number in Session - database port number) 
 
                                    Destination ( database IP address: Source Port)
 
-                                   Local, Auto
+                                   Select: Local, Auto
 1. Go back to the Session tab: Save session
 
 CMD line:
