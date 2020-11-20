@@ -13,3 +13,7 @@ http://www.spatialecology.com/gme/
 https://cran.r-project.org/web/packages/spatialEco/spatialEco.pdf
 
 https://www.sciencedirect.com/topics/computer-science/spatial-sampling
+
+https://automating-gis-processes.github.io/site/develop/notebooks/L3/nearest-neighbor-faster.html - Describes the nearest neighbor approach used to generate the first subsample.
+
+https://jakevdp.github.io/blog/2013/04/29/benchmarking-nearest-neighbor-searches-in-python/ - Describes the different params used to tweak the nearest neighbor approach.
